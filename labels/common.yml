@@ -87,9 +87,12 @@
   color: "d93f0b"
   description: "Worked in an earlier release"
 
+# Covers both improving performance and measuring it. A flag rather than a type
+# so it combines: a benchmark suite is type:test + performance, an optimization
+# is type:feature or type:chore + performance.
 - name: "performance"
   color: "d93f0b"
-  description: "Latency, throughput, allocation, or footprint"
+  description: "Performance improvements or testing: latency, throughput, allocation, or footprint"
 
 # Not optional. Dependabot creates this label itself when it is missing, and a
 # pruning sync would then delete and re-create it every Monday. Declaring it

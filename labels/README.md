@@ -26,9 +26,9 @@ vocabulary is split between them rather than duplicated.
 
 Forty-two is large because it is four independent dimensions rather than one
 flat list — a given issue carries roughly three of them, not forty. Candidates
-to cut first if the vocabulary turns noisy: `performance`, `regression`,
-`docs:site`, `compat:runtime`, `release:versioning`. Each is a one-line deletion
-and a re-sync.
+to cut first if the vocabulary turns noisy: `regression`, `docs:site`,
+`compat:runtime`, `release:versioning`. Each is a one-line deletion and a
+re-sync.
 
 `package` is deliberately not folded into `sdk`. `kuri` is the only repository
 in the org with published releases and it is a Kotlin URI library, not a port.
